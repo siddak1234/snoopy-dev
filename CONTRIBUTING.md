@@ -2,11 +2,11 @@
 
 ## One-time setup
 
-1. Get added as a collaborator on `siddak1234/snoopy` (ask Siddak).
+1. Get added as a collaborator on `siddak1234/snoopy-dev` (ask Siddak).
 2. Clone and install:
 
    ```bash
-   git clone https://github.com/siddak1234/snoopy.git
+   git clone https://github.com/siddak1234/snoopy-dev.git
    cd snoopy
    npm install
    ```
@@ -16,7 +16,7 @@
 
 ## Workflow
 
-- **Never commit to `main`** — it is protected; direct pushes are rejected.
+- **Never commit to `main`** — it is protected; direct pushes are rejected. This applies to everyone, including the repo owner: every change lands via pull request.
 - Create a feature branch: `git checkout -b feat/<service-name>`
 - Commit, push the branch, and open a PR into `main`.
 - The PR merges only after CI (Lint + Typecheck) passes **and** Siddak approves. PRs are squash-merged; the branch is auto-deleted after merge.
